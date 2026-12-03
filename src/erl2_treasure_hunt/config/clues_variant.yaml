@@ -1,0 +1,16 @@
+# A different hunt, to check that nothing is hard-coded:
+# A -> clues in B and D;  B -> treasure in C;  D -> the key is here;  C -> treasure
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    locations: ["A", "B", "C", "D"]
+    descriptions:
+      - "There are clues in B and D."
+      - "The treasure is in C, but you need the key."
+      - "Here is the treasure! You can open it only if you have the key."
+      - "Here is the key!"
+    clue_locations: ["B,D", "", "", ""]
+    key_locations: ["", "", "", "D"]
+    treasure_locations: ["", "C", "", ""]
+    key_here: [false, false, false, true]
+    treasure_here: [false, false, true, false]
