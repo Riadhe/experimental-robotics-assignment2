@@ -1,0 +1,6 @@
+# Waypoints in the lab (map frame of maps/lab_map, origin = start pose of the robot)
+start: {x: 0.0,    y: 0.0}
+a:     {x: -0.435, y: -1.801}   # marker 1
+b:     {x: -0.455, y: 0.420}    # marker 2
+c:     {x: 0.416,  y: -0.194}   # marker 3
+d:     {x: -1.589, y: -1.374}   # marker 4

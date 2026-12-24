@@ -80,7 +80,8 @@ def generate_launch_description():
 
     actions = [
         action('move_to_action', 'move_to'),
-        action('search_marker_action', 'search_marker', {'rate': 10.0}),
+        action('search_marker_action', 'search_marker',
+               {'rate': 10.0, 'search_speed': 0.7, 'max_omega': 0.7}),
         action('read_clue_action', 'read_clue'),
         action('oracle_check_action', 'pick_key'),
         action('oracle_check_action', 'claim_treasure'),
